@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jogo | Gatobotânica</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/jogo.css">
+</head>
+
+<body class="pagina-jogo">
+
+    <header class="topo" aria-label="Menu superior do jogo">
+        <div class="topo-esquerda">
+            <div class="painel-nivel">
+                <label for="nivel">Nível</label>
+                <select id="nivel">
+                    <option value="facil">Fácil (6 pares)</option>
+                    <option value="medio">Médio (8 pares)</option>
+                    <option value="dificil">Difícil (10 pares)</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="topo-centro">
+            <img class="topo-logo" src="img/img-decoracao/logo-removebg-preview.png"
+                alt="Gatobotânica: memória e curiosidades">
+        </div>
+
+        <div class="topo-direita">
+            <div class="controles">
+                <button type="button" id="btn-play" class="botao btn-controle btn-play">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M8 5v14l11-7z" />
+                    </svg>
+                    <span id="texto-play">Jogar</span>
+                </button>
+                <button type="button" id="btn-pause" class="botao btn-controle">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 5h4v14H6zM14 5h4v14h-4z" />
+                    </svg>
+                    Pausar
+                </button>
+                <button type="button" id="btn-stop" class="botao btn-controle">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 6h12v12H6z" />
+                    </svg>
+                    Parar
+                </button>
+            </div>
+
+            <div class="topo-jogador">
+                <span class="jogador" title="Jogador logado"><strong id="nome-jogador"></strong></span>
+                <button type="button" id="btn-sair" class="botao botao-suave">Sair</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="jogo">
+        <div class="mesa">
+            <div id="tabuleiro" class="tabuleiro vazio" role="group" aria-label="Tabuleiro de cartas">
+                <p class="vazio-texto">Escolha o nível e clique em Jogar.</p>
+            </div>
+            <div id="pausa" class="pausa" hidden>
+                <p>Jogo pausado</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="rodape-jogo" aria-label="Placar e cronômetro">
+        <div class="rodape-item rodape-esquerda">
+            <span>Pares:</span>
+            <strong id="pares">0/6</strong>
+        </div>
+
+        <div class="rodape-item rodape-centro">
+            <p class="relogio" id="relogio" role="timer" aria-label="Tempo restante">02:00</p>
+        </div>
+
+        <div class="rodape-item rodape-direita">
+            <span>Tentativas:</span>
+            <strong id="tentativas">0</strong>
+        </div>
+    </footer>
+
+    <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" hidden>
+        <div class="modal-caixa">
+            <img id="modal-img" class="modal-img" src="" alt="">
+            <div class="modal-corpo">
+                <h2 id="modal-titulo"></h2>
+                <p id="modal-texto"></p>
+                <div class="modal-barra" aria-hidden="true"><span></span></div>
+                <button type="button" id="btn-pular" class="botao">Pular</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/mensagem.js"></script>
+    <script src="js/dados.js"></script>
+    <script src="js/sons.js"></script>
+    <script src="js/jogo.js"></script>
+</body>
+
+</html>
