@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cadastro | Gatobotânica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="pagina-entrada">
+    <main class="cartao">
+    <img class="logo" src="img/img-decoracao/logo-vertical-removebg-preview.png" alt="Gatobotânica: memória e curiosidades">
+    <h1 class="so-leitor">Criar conta</h1>
+
+    <form id="form-cadastro" novalidate>
+      <div class="campo campo-icone">
+        <img src="img/img-decoracao/preenche-gato-usuario-removebg-preview.png" alt="" aria-hidden="true">
+        <label class="so-leitor" for="usuario">Nome de usuário</label>
+        <input id="usuario" type="text" placeholder="Nome de usuário..." autocomplete="username">
+      </div>
+
+      <div class="campo campo-icone">
+        <img src="img/img-decoracao/preenche-gato-senha-removebg-preview.png" alt="" aria-hidden="true">
+        <label class="so-leitor" for="senha">Senha</label>
+        <input id="senha" type="password" placeholder="Senha..." autocomplete="new-password">
+      </div>
+
+      <div class="campo campo-icone">
+        <img src="img/img-decoracao/preenche-gato-confirmar-senha-removebg-preview.png" alt="" aria-hidden="true">
+        <label class="so-leitor" for="confirmar">Confirmar senha</label>
+        <input id="confirmar" type="password" placeholder="Confirmar senha..." autocomplete="new-password">
+      </div>
+
+      <div class="acoes">
+        <button type="submit" class="botao">Cadastrar</button>
+      </div>
+    </form>
+
+    <p class="rodape-cartao">Já tem conta? <a href="index.html">Entrar</a></p>
+  </main>
+
+  <script src="js/usuarios.js"></script>
+  <script src="js/mensagem.js"></script>
+  <script src="js/sons.js"></script>
+  <script src="js/cadastro.js"></script>
+</body>
+</html>
